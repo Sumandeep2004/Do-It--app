@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+ @import url("https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
 * {
   margin: 0px;
   padding: 0px;
@@ -800,10 +800,139 @@
   }
 }
 
-/* Responsive */
+
 @media (max-width: 600px) {
   .footer {
     font-size: 0.85rem;
     padding: 12px;
+  }
+} 
+
+/* ===================== */
+/* 📱 RESPONSIVE FIXES   */
+/* ===================== */
+
+/* For tablets and smaller laptops */
+@media (max-width: 1024px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .heading1 {
+    font-size: 2rem;
+  }
+
+  .features-section {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .feature-card {
+    width: 85%;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  }
+}
+
+/* For mobile devices */
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .login_btn {
+    width: 130px;
+    height: 32px;
+    font-size: 14px;
+  }
+
+  .heading1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .tagline {
+    font-size: 1rem;
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .features-section {
+    padding: 20px;
+  }
+
+  .feature-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .dashboard-container {
+    padding: 2rem 1rem;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tasks-page {
+    padding: 20px;
+  }
+
+  .task-input {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .task-input input,
+  .task-input button {
+    width: 100%;
+    border-radius: 10px;
+  }
+
+  .mood-note-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer {
+    font-size: 0.85rem;
+    padding: 12px;
+  }
+}
+
+/* For very small screens (phones < 480px) */
+@media (max-width: 480px) {
+  .heading1 {
+    font-size: 1.5rem;
+  }
+
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .feature-card p {
+    font-size: 0.9rem;
+  }
+
+  .startbtn {
+    width: 140px;
+    font-size: 16px;
+  }
+
+  .navbar ul li a {
+    font-size: 15px;
+  }
+
+  .tasks-title {
+    font-size: 1.4rem;
+  }
+
+  .dashboard-card {
+    padding: 1rem;
   }
 }
