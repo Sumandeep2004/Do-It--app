@@ -5,7 +5,7 @@ function Feature_card() {
     <div className="features-section">
   <div className="feature-card">
     <h3>Track Your Habits</h3>
-    <p>Stay consistent and build better habits with daily tracking.</p>
+    <p> Always Stay consistent and build better habits with daily tracking.</p>
   </div>
 
   <div className="feature-card">
