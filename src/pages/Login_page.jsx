@@ -37,7 +37,10 @@ function Login_page() {
         timer: 1200,
         showConfirmButton: false,
       });
-      setTimeout(() => navigate("/dashboard", { replace: true }), 1200);
+      setTimeout(() => {
+  navigate("/dashboard", { replace: true });
+  window.dispatchEvent(new Event("userLoggedIn")); // This triggers Dashboard update
+}, 1000);
     }
   }, [navigate]);
 

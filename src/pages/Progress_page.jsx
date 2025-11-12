@@ -110,8 +110,9 @@ function Progress_page() {
             <p className="ai-text">“{aiFeedback}”</p>
           )}
         </div>
-        <Footer />
+       
       </div>
+       <Footer />
     </>
   );
 }

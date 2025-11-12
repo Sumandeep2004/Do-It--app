@@ -35,7 +35,7 @@ function Dash_nav() {
             <Link to="/task_page">Tasks</Link>
           </li>
           <li>
-            <Link to="/">Your Progress</Link>
+            <Link to="/progress_page">Your Progress</Link>
           </li>
           <li>
             <button

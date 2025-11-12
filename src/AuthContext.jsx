@@ -1,4 +1,4 @@
-// src/AuthContext.js
+
 import { createContext, useContext, useEffect, useState } from "react";
 
 const AuthContext = createContext();
@@ -25,5 +25,4 @@ export const AuthProvider = ({ children }) => {
   );
 };
 
-// ✅ Make sure this line is present
 export const useAuth = () => useContext(AuthContext);
