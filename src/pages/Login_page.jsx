@@ -167,12 +167,14 @@ function Login_page() {
               <h1 className="modal-title fs-5" id="loginModalLabel">
                 Login
               </h1>
-              <button
-                type="button"
-                className="btn-close"
-                data-bs-dismiss="modal"
-                aria-label="Close"
-              ></button>
+             <button
+  type="button"
+  className="btn-close"
+  data-bs-dismiss="modal"
+  aria-label="Close"
+  onClick={() => navigate("/")}
+/>
+
             </div>
 
             <div className="modal-body">
@@ -252,12 +254,14 @@ function Login_page() {
               <h1 className="modal-title fs-5" id="signupModalLabel">
                 Create Account
               </h1>
-              <button
-                type="button"
-                className="btn-close"
-                data-bs-dismiss="modal"
-                aria-label="Close"
-              ></button>
+             <button
+  type="button"
+  className="btn-close"
+  data-bs-dismiss="modal"
+  aria-label="Close"
+  onClick={() => navigate("/")}
+/>
+
             </div>
 
             <div className="modal-body">
